@@ -1,0 +1,255 @@
+======================================================================
+REPORTE DE GASTOS PERSONALES
+======================================================================
+
+1. Comida rápida
+   Monto: $38.40
+   Categoría: Alimentación
+   Fecha: 2026-05-20T19:03:29.792799
+
+2. Pastas
+   Monto: $36.80
+   Categoría: Alimentación
+   Fecha: 2026-05-20T19:03:29.792799
+
+3. Parqueo mensual
+   Monto: $86.43
+   Categoría: Transporte
+   Fecha: 2026-05-20T19:03:29.792799
+
+4. Dentista
+   Monto: $276.58
+   Categoría: Servicios
+   Fecha: 2026-05-20T19:03:29.792799
+
+5. Mantenimiento auto
+   Monto: $82.04
+   Categoría: Transporte
+   Fecha: 2026-05-18T19:03:29.792799
+
+6. Gasolina
+   Monto: $69.46
+   Categoría: Transporte
+   Fecha: 2026-05-18T19:03:29.792799
+
+7. Taller de matemática
+   Monto: $276.58
+   Categoría: Escuela
+   Fecha: 2026-05-17T19:03:29.792799
+
+8. Spotify
+   Monto: $56.78
+   Categoría: Entretenimiento
+   Fecha: 2026-05-16T19:03:29.792799
+
+9. Reparación
+   Monto: $184.79
+   Categoría: Servicios
+   Fecha: 2026-05-16T19:03:29.792799
+
+10. Billar
+   Monto: $80.85
+   Categoría: Entretenimiento
+   Fecha: 2026-05-16T19:03:29.792799
+
+11. Clases de inglés
+   Monto: $342.38
+   Categoría: Escuela
+   Fecha: 2026-05-15T19:03:29.792799
+
+12. Donación
+   Monto: $136.26
+   Categoría: Otros
+   Fecha: 2026-05-15T19:03:29.792799
+
+13. Carne y pollo
+   Monto: $77.46
+   Categoría: Alimentación
+   Fecha: 2026-05-15T19:03:29.792799
+
+14. Higiene personal
+   Monto: $144.55
+   Categoría: Otros
+   Fecha: 2026-05-14T19:03:29.792799
+
+15. Desayuno en café
+   Monto: $49.84
+   Categoría: Alimentación
+   Fecha: 2026-05-12T19:03:29.792799
+
+16. Gym
+   Monto: $40.98
+   Categoría: Servicios
+   Fecha: 2026-05-07T19:03:29.792799
+
+17. Juegos de video
+   Monto: $54.50
+   Categoría: Entretenimiento
+   Fecha: 2026-05-07T19:03:29.792799
+
+18. Revisión técnica
+   Monto: $85.85
+   Categoría: Transporte
+   Fecha: 2026-05-05T19:03:29.792799
+
+19. Comida china
+   Monto: $11.87
+   Categoría: Alimentación
+   Fecha: 2026-05-05T19:03:29.792799
+
+20. Snacks
+   Monto: $45.38
+   Categoría: Alimentación
+   Fecha: 2026-05-04T19:03:29.792799
+
+21. Llantas nuevas
+   Monto: $20.78
+   Categoría: Transporte
+   Fecha: 2026-05-02T19:03:29.792799
+
+22. Libros
+   Monto: $34.87
+   Categoría: Entretenimiento
+   Fecha: 2026-04-30T19:03:29.792799
+
+23. Dentista
+   Monto: $267.62
+   Categoría: Servicios
+   Fecha: 2026-04-30T19:03:29.792799
+
+24. Souvenirs
+   Monto: $96.63
+   Categoría: Otros
+   Fecha: 2026-04-30T19:03:29.792799
+
+25. Libros de texto
+   Monto: $446.01
+   Categoría: Escuela
+   Fecha: 2026-04-29T19:03:29.792799
+
+26. Bebidas
+   Monto: $14.24
+   Categoría: Alimentación
+   Fecha: 2026-04-28T19:03:29.792799
+
+27. Libros de texto
+   Monto: $361.84
+   Categoría: Escuela
+   Fecha: 2026-04-26T19:03:29.792799
+
+28. Disney+
+   Monto: $108.66
+   Categoría: Entretenimiento
+   Fecha: 2026-04-26T19:03:29.792799
+
+29. Leche y lácteos
+   Monto: $48.57
+   Categoría: Alimentación
+   Fecha: 2026-04-25T19:03:29.792799
+
+30. Juegos de video
+   Monto: $84.53
+   Categoría: Entretenimiento
+   Fecha: 2026-04-22T19:03:29.792799
+
+31. Lavado de auto
+   Monto: $95.68
+   Categoría: Transporte
+   Fecha: 2026-04-22T19:03:29.792799
+
+32. Batería
+   Monto: $68.05
+   Categoría: Transporte
+   Fecha: 2026-04-20T19:03:29.792799
+
+33. Ropa nueva
+   Monto: $104.91
+   Categoría: Otros
+   Fecha: 2026-04-19T19:03:29.792799
+
+34. Streaming
+   Monto: $210.96
+   Categoría: Servicios
+   Fecha: 2026-04-17T19:03:29.792799
+
+35. Revista
+   Monto: $60.75
+   Categoría: Entretenimiento
+   Fecha: 2026-04-13T19:03:29.792799
+
+36. Uber
+   Monto: $10.51
+   Categoría: Transporte
+   Fecha: 2026-04-13T19:03:29.792799
+
+37. Netflix
+   Monto: $39.20
+   Categoría: Entretenimiento
+   Fecha: 2026-04-10T19:03:29.792799
+
+38. Medicina
+   Monto: $27.43
+   Categoría: Otros
+   Fecha: 2026-04-09T19:03:29.792799
+
+39. Uniformes
+   Monto: $20.40
+   Categoría: Escuela
+   Fecha: 2026-04-07T19:03:29.792799
+
+40. Spotify
+   Monto: $140.78
+   Categoría: Entretenimiento
+   Fecha: 2026-04-06T19:03:29.792799
+
+41. Grocery shopping
+   Monto: $50.72
+   Categoría: Alimentación
+   Fecha: 2026-04-03T19:03:29.792799
+
+42. Sushi
+   Monto: $56.19
+   Categoría: Alimentación
+   Fecha: 2026-04-02T19:03:29.792799
+
+43. Mercado semanal
+   Monto: $45.01
+   Categoría: Alimentación
+   Fecha: 2026-03-30T19:03:29.792799
+
+44. Bolsa
+   Monto: $173.45
+   Categoría: Otros
+   Fecha: 2026-03-27T19:03:29.792799
+
+45. Almuerzo en restaurante
+   Monto: $56.54
+   Categoría: Alimentación
+   Fecha: 2026-03-26T19:03:29.792799
+
+46. Compra de frutas
+   Monto: $59.46
+   Categoría: Alimentación
+   Fecha: 2026-03-26T19:03:29.792799
+
+47. Netflix
+   Monto: $108.17
+   Categoría: Entretenimiento
+   Fecha: 2026-03-25T19:03:29.792799
+
+48. Streaming
+   Monto: $219.32
+   Categoría: Servicios
+   Fecha: 2026-03-24T19:03:29.792799
+
+49. Snacks
+   Monto: $60.24
+   Categoría: Alimentación
+   Fecha: 2026-03-23T19:03:29.792799
+
+50. Reparación
+   Monto: $259.32
+   Categoría: Servicios
+   Fecha: 2026-03-21T19:03:29.792799
+
+======================================================================

@@ -1,0 +1,302 @@
+[
+    {
+        "concepto": "Comida rápida",
+        "monto": 38.4,
+        "categoria": "Alimentación",
+        "fecha": "2026-05-20T19:03:29.792799"
+    },
+    {
+        "concepto": "Pastas",
+        "monto": 36.8,
+        "categoria": "Alimentación",
+        "fecha": "2026-05-20T19:03:29.792799"
+    },
+    {
+        "concepto": "Parqueo mensual",
+        "monto": 86.43,
+        "categoria": "Transporte",
+        "fecha": "2026-05-20T19:03:29.792799"
+    },
+    {
+        "concepto": "Dentista",
+        "monto": 276.58,
+        "categoria": "Servicios",
+        "fecha": "2026-05-20T19:03:29.792799"
+    },
+    {
+        "concepto": "Mantenimiento auto",
+        "monto": 82.04,
+        "categoria": "Transporte",
+        "fecha": "2026-05-18T19:03:29.792799"
+    },
+    {
+        "concepto": "Gasolina",
+        "monto": 69.46,
+        "categoria": "Transporte",
+        "fecha": "2026-05-18T19:03:29.792799"
+    },
+    {
+        "concepto": "Taller de matemática",
+        "monto": 276.58,
+        "categoria": "Escuela",
+        "fecha": "2026-05-17T19:03:29.792799"
+    },
+    {
+        "concepto": "Spotify",
+        "monto": 56.78,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-05-16T19:03:29.792799"
+    },
+    {
+        "concepto": "Reparación",
+        "monto": 184.79,
+        "categoria": "Servicios",
+        "fecha": "2026-05-16T19:03:29.792799"
+    },
+    {
+        "concepto": "Billar",
+        "monto": 80.85,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-05-16T19:03:29.792799"
+    },
+    {
+        "concepto": "Clases de inglés",
+        "monto": 342.38,
+        "categoria": "Escuela",
+        "fecha": "2026-05-15T19:03:29.792799"
+    },
+    {
+        "concepto": "Donación",
+        "monto": 136.26,
+        "categoria": "Otros",
+        "fecha": "2026-05-15T19:03:29.792799"
+    },
+    {
+        "concepto": "Carne y pollo",
+        "monto": 77.46,
+        "categoria": "Alimentación",
+        "fecha": "2026-05-15T19:03:29.792799"
+    },
+    {
+        "concepto": "Higiene personal",
+        "monto": 144.55,
+        "categoria": "Otros",
+        "fecha": "2026-05-14T19:03:29.792799"
+    },
+    {
+        "concepto": "Desayuno en café",
+        "monto": 49.84,
+        "categoria": "Alimentación",
+        "fecha": "2026-05-12T19:03:29.792799"
+    },
+    {
+        "concepto": "Gym",
+        "monto": 40.98,
+        "categoria": "Servicios",
+        "fecha": "2026-05-07T19:03:29.792799"
+    },
+    {
+        "concepto": "Juegos de video",
+        "monto": 54.5,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-05-07T19:03:29.792799"
+    },
+    {
+        "concepto": "Revisión técnica",
+        "monto": 85.85,
+        "categoria": "Transporte",
+        "fecha": "2026-05-05T19:03:29.792799"
+    },
+    {
+        "concepto": "Comida china",
+        "monto": 11.87,
+        "categoria": "Alimentación",
+        "fecha": "2026-05-05T19:03:29.792799"
+    },
+    {
+        "concepto": "Snacks",
+        "monto": 45.38,
+        "categoria": "Alimentación",
+        "fecha": "2026-05-04T19:03:29.792799"
+    },
+    {
+        "concepto": "Llantas nuevas",
+        "monto": 20.78,
+        "categoria": "Transporte",
+        "fecha": "2026-05-02T19:03:29.792799"
+    },
+    {
+        "concepto": "Libros",
+        "monto": 34.87,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-04-30T19:03:29.792799"
+    },
+    {
+        "concepto": "Dentista",
+        "monto": 267.62,
+        "categoria": "Servicios",
+        "fecha": "2026-04-30T19:03:29.792799"
+    },
+    {
+        "concepto": "Souvenirs",
+        "monto": 96.63,
+        "categoria": "Otros",
+        "fecha": "2026-04-30T19:03:29.792799"
+    },
+    {
+        "concepto": "Libros de texto",
+        "monto": 446.01,
+        "categoria": "Escuela",
+        "fecha": "2026-04-29T19:03:29.792799"
+    },
+    {
+        "concepto": "Bebidas",
+        "monto": 14.24,
+        "categoria": "Alimentación",
+        "fecha": "2026-04-28T19:03:29.792799"
+    },
+    {
+        "concepto": "Libros de texto",
+        "monto": 361.84,
+        "categoria": "Escuela",
+        "fecha": "2026-04-26T19:03:29.792799"
+    },
+    {
+        "concepto": "Disney+",
+        "monto": 108.66,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-04-26T19:03:29.792799"
+    },
+    {
+        "concepto": "Leche y lácteos",
+        "monto": 48.57,
+        "categoria": "Alimentación",
+        "fecha": "2026-04-25T19:03:29.792799"
+    },
+    {
+        "concepto": "Juegos de video",
+        "monto": 84.53,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-04-22T19:03:29.792799"
+    },
+    {
+        "concepto": "Lavado de auto",
+        "monto": 95.68,
+        "categoria": "Transporte",
+        "fecha": "2026-04-22T19:03:29.792799"
+    },
+    {
+        "concepto": "Batería",
+        "monto": 68.05,
+        "categoria": "Transporte",
+        "fecha": "2026-04-20T19:03:29.792799"
+    },
+    {
+        "concepto": "Ropa nueva",
+        "monto": 104.91,
+        "categoria": "Otros",
+        "fecha": "2026-04-19T19:03:29.792799"
+    },
+    {
+        "concepto": "Streaming",
+        "monto": 210.96,
+        "categoria": "Servicios",
+        "fecha": "2026-04-17T19:03:29.792799"
+    },
+    {
+        "concepto": "Revista",
+        "monto": 60.75,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-04-13T19:03:29.792799"
+    },
+    {
+        "concepto": "Uber",
+        "monto": 10.51,
+        "categoria": "Transporte",
+        "fecha": "2026-04-13T19:03:29.792799"
+    },
+    {
+        "concepto": "Netflix",
+        "monto": 39.2,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-04-10T19:03:29.792799"
+    },
+    {
+        "concepto": "Medicina",
+        "monto": 27.43,
+        "categoria": "Otros",
+        "fecha": "2026-04-09T19:03:29.792799"
+    },
+    {
+        "concepto": "Uniformes",
+        "monto": 20.4,
+        "categoria": "Escuela",
+        "fecha": "2026-04-07T19:03:29.792799"
+    },
+    {
+        "concepto": "Spotify",
+        "monto": 140.78,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-04-06T19:03:29.792799"
+    },
+    {
+        "concepto": "Grocery shopping",
+        "monto": 50.72,
+        "categoria": "Alimentación",
+        "fecha": "2026-04-03T19:03:29.792799"
+    },
+    {
+        "concepto": "Sushi",
+        "monto": 56.19,
+        "categoria": "Alimentación",
+        "fecha": "2026-04-02T19:03:29.792799"
+    },
+    {
+        "concepto": "Mercado semanal",
+        "monto": 45.01,
+        "categoria": "Alimentación",
+        "fecha": "2026-03-30T19:03:29.792799"
+    },
+    {
+        "concepto": "Bolsa",
+        "monto": 173.45,
+        "categoria": "Otros",
+        "fecha": "2026-03-27T19:03:29.792799"
+    },
+    {
+        "concepto": "Almuerzo en restaurante",
+        "monto": 56.54,
+        "categoria": "Alimentación",
+        "fecha": "2026-03-26T19:03:29.792799"
+    },
+    {
+        "concepto": "Compra de frutas",
+        "monto": 59.46,
+        "categoria": "Alimentación",
+        "fecha": "2026-03-26T19:03:29.792799"
+    },
+    {
+        "concepto": "Netflix",
+        "monto": 108.17,
+        "categoria": "Entretenimiento",
+        "fecha": "2026-03-25T19:03:29.792799"
+    },
+    {
+        "concepto": "Streaming",
+        "monto": 219.32,
+        "categoria": "Servicios",
+        "fecha": "2026-03-24T19:03:29.792799"
+    },
+    {
+        "concepto": "Snacks",
+        "monto": 60.24,
+        "categoria": "Alimentación",
+        "fecha": "2026-03-23T19:03:29.792799"
+    },
+    {
+        "concepto": "Reparación",
+        "monto": 259.32,
+        "categoria": "Servicios",
+        "fecha": "2026-03-21T19:03:29.792799"
+    }
+]
